@@ -3,7 +3,7 @@
 #include <string>
 
 // Returns true if s reads the same forwards and backwards (case-sensitive).
-bool isPalindrom(const std::string& s);
+bool isPalindrome(const std::string& s);
 
 // Returns true if t is an anagram of s (lowercase English letters only).
 bool isAnagram(const std::string& s, const std::string& t);

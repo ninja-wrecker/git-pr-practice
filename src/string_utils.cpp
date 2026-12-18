@@ -2,7 +2,7 @@
 
 #include <array>
 
-bool isPalindrom(const std::string& s)
+bool isPalindrome(const std::string& s)
 {
 	size_t left = 0;
 	size_t right = s.empty() ? 0 : s.size() - 1;
