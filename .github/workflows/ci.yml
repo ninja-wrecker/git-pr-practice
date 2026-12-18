@@ -2,7 +2,7 @@ name: CI
 
 # When to run: on every pull request, and on every push to main (i.e. after a merge)
 on:
-  pull request:
+  pull_request:
   push:
     branches: [main]
 
@@ -18,7 +18,7 @@ jobs:
       - name: Check out the code
         uses: actions/checkout@v4
 
-      - name: Confgiure (CMake)
+      - name: Configure (CMake)
         run: cmake -S . -B build
 
       - name: Build
