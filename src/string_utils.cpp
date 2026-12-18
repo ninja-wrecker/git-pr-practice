@@ -27,7 +27,7 @@ bool isAnagram(const std::string& s, const std::string& t)
 		return false;
 	}
 
-	std::array<int, 26> count;
+	std::array<int, 26> count{};
 	for (size_t i = 0; i < s.size(); i++)
 	{
 		count[s[i] - 'a']++;
