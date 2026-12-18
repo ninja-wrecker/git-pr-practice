@@ -21,9 +21,9 @@ static void check(const std::string& name, bool got, bool expected)
 
 int main()
 {
-	check("palindrom: racecar", isPalindrom("racecar"), true);
-	check("palindrom: hello", isPalindrom("hello"), false);
-	check("palindrom: empty", isPalindrom(""), true);
+	check("palindrom: racecar", isPalindrome("racecar"), true);
+	check("palindrom: hello", isPalindrome("hello"), false);
+	check("palindrom: empty", isPalindrome(""), true);
 	check("anagram: listen/silent", isAnagram("listen","silent"), true);
 	check("anagram: rat/car", isAnagram("rat","car"), false);
 
