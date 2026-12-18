@@ -1,0 +1,28 @@
+name: CI
+
+# When to run: on every pull request, and on every push to main (i.e. after a merge)
+on:
+  pull request:
+  push:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    name: Build and test (${{ matrix.os }})
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Confgiure (CMake)
+        run: cmake -S . -B build
+
+      - name: Build
+        run: cmake --build build --config Release
+
+      - name: Run tests 
+        run: ctest --test-dir build -C Release --output-on-failure
