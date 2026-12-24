@@ -26,6 +26,8 @@ int main()
 	check("palindrom: empty", isPalindrome(""), true);
 	check("anagram: listen/silent", isAnagram("listen","silent"), true);
 	check("anagram: rat/car", isAnagram("rat","car"), false);
+	check("palindrom ignore case: RaceCar", isPalindromeIgnoreCase("RaceCar"), true);
+	check("palindrom ignore case: Hello", isPalindromeIgnoreCase("Hello"), false);
 
 	return g_failures == 0 ? 0 : 1;
 
