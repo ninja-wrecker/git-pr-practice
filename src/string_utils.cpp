@@ -21,14 +21,14 @@ bool isPalindrome(const std::string& s)
 	return true;
 }
 
-bool isPalindromIgnoreCase(const std::string& s)
+bool isPalindromeIgnoreCase(const std::string& s)
 {
 	size_t left = 0;
 	size_t right = s.empty() ? 0 : s.size() - 1;
 
 	while (left < right)
 	{
-		if (std::tolower(s[left]) != std::tolower(s[right]))
+		if (std::tolower(static_cast<unsigned char>(s[left])) != std::tolower(static_cast<unsigned char>(s[right])))
 		{
 			return false;
 		}
